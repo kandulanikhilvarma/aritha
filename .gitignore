@@ -1,0 +1,10 @@
+dist/
+node_modules/
+.vercel/
+.env*
+.claude/
+art/out/
+__pycache__/
+*.blend1
+.DS_Store
+Thumbs.db

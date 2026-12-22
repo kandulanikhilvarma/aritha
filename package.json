@@ -1,0 +1,14 @@
+{
+  "name": "aritha",
+  "version": "1.0.0",
+  "description": "Free tools that join Indian farms and homes",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/build.mjs && node scripts/serve.mjs",
+    "test": "node --test"
+  }
+}
